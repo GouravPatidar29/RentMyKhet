@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 60 30% 96%; /* Warm off-white */
+    --foreground: 120 10% 20%; /* Deep green-gray */
+
+    --card: 0 0% 100%;
+    --card-foreground: 120 10% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 120 10% 20%;
+
+    --primary: 142 71% 28%; /* Rich agricultural green */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 120 20% 90%;
+    --secondary-foreground: 142 71% 28%;
+
+    --muted: 60 20% 90%;
+    --muted-foreground: 120 5% 45%;
+
+    --accent: 45 93% 50%; /* Harvest gold/orange */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 120 10% 88%;
+    --input: 120 10% 88%;
+    --ring: 142 71% 28%;
+
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+/* Custom Utilities for Premium Vibe */
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-sm;
+  }
+  .glass-dark {
+    @apply bg-black/40 backdrop-blur-md border border-white/10 shadow-lg text-white;
+  }
+}
